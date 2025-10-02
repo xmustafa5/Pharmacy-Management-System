@@ -25,9 +25,9 @@ export default function App() {
     setIsAuthenticated(false);
   };
 
-  if (!isAuthenticated) {
-    return <LoginPage onLogin={handleLogin} />;
-  }
+  // if (!isAuthenticated) {
+  //   return <LoginPage onLogin={handleLogin} />;
+  // }
 
   return (
     <Router>
